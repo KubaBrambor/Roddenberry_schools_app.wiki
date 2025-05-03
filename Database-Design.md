@@ -2,15 +2,10 @@
 
 ## Overview
 
-This document describes the database design implementation for our project, created using [DB Designer](https://www.dbdesigner.net/). The design follows database normalization principles to ensure data integrity and optimize storage.
+This document describes the database design implementation for our project, created using [SQLDBM](https://sqldbm.com/Home/). The design follows database normalization principles to ensure data integrity and optimize storage.
 
 ![Database Diagram](./database_design/diagram.png)
 _Visual representation of our database structure_
-
-## Access the Design
-
-**Live Database**:
-Hosted on [DB Designer](https://dbdesigner.page.link/CUcCSv9bC8eZ4tcq8) with more details.
 
 ## Design Implementation
 

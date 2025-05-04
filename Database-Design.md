@@ -7,9 +7,6 @@ This document describes the database design implementation for our project, crea
 ![Database Diagram](./database_design/diagram.png)
 _Visual representation of our database structure_
 
-Structure and connections
-[Diagram pdf](./database_design/diagram.pdf)
-
 ## Access the Design
 
 **Live Database**:

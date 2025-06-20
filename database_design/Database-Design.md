@@ -4,7 +4,7 @@
 
 This document describes the database design implementation for our project, created using [dbdiagram.io](https://dbdiagram.io/home). The design follows database normalization principles to ensure data integrity and optimize storage.
 
-![Database Diagram](./diagram.png)
+![Database Diagram](database_design/diagram.png)
 _Visual representation of our database structure_
 
 ## Access the Design

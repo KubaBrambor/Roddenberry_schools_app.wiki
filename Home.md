@@ -21,7 +21,7 @@ To rank schools numerically (0️⃣-💯)) based on standardized exam performan
 
 #### Take a look at:
 
-- [Backend Architecture](./presentation/backend_architecture.pdf)
-- [Database Design](./database_design/Database-Design)
-- [REST API Basics](./important_concepts/REST_API_Basics)
-- [SQL vs NoSQL](./important_concept/SQL_vs_NoSQL)
+- [Backend Architecture](presentation/backend_architecture.pdf)
+- [Database Design](Database-Design)
+- [REST API Basics](REST_API_Basics)
+- [SQL vs NoSQL](SQL_vs_NoSQL)

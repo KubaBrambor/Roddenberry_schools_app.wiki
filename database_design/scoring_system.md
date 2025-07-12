@@ -10,7 +10,7 @@ For $n$ subjects over $k$ years:
 1. **Compute Weighted Mediana for Each Subject:**
 
 $$
-\mathrm{Med}_i = \frac{\sum_{j=1}^{k} \bigl(\text{mediana}_{i,j} \times n_{i,j}\bigr)}{\sum_{j=1}^{k} n_{i,j}}
+\text{Med}_i = \frac{\sum_{j=1}^{k} (\text{mediana}_{i,j} \times n_{i,j})}{\sum_{j=1}^{k} n_{i,j}}
 $$
 
 Where:
@@ -21,7 +21,7 @@ Where:
 2. **Calculate Overall Score:**
 
 $$
-P = \sum_{i=1}^{n} w_i \times \mathrm{Med}_i
+P = \sum_{i=1}^{n} w_i \times \text{Med}_i
 $$
 
 Where:
@@ -67,19 +67,19 @@ For each subject, compute the weighted average of the mediana over the four year
 **Maths:**
 
 $$
-\mathrm{Med}_m = \frac{(60 \times 50) + (62 \times 55) + (65 \times 60) + (63 \times 52)}{50 + 55 + 60 + 52} = \frac{13,586}{217} \approx 62.6\%
+\text{Med}_m = \frac{(60 \times 50) + (62 \times 55) + (65 \times 60) + (63 \times 52)}{50 + 55 + 60 + 52} = \frac{13,586}{217} \approx 62.6\%
 $$
 
 **Polish:**
 
 $$
-\mathrm{Med}_p = \frac{(58 \times 50) + (61 \times 55) + (63 \times 60) + (59 \times 52)}{50 + 55 + 60 + 52} = \frac{13,103}{217} \approx 60.4\%
+\text{Med}_p = \frac{(58 \times 50) + (61 \times 55) + (63 \times 60) + (59 \times 52)}{50 + 55 + 60 + 52} = \frac{13,103}{217} \approx 60.4\%
 $$
 
 **English:**
 
 $$
-\mathrm{Med}_a = \frac{(55 \times 50) + (57 \times 55) + (60 \times 60) + (58 \times 52)}{50 + 55 + 60 + 52} = \frac{12,501}{217} \approx 57.6\%
+\text{Med}_e = \frac{(55 \times 50) + (57 \times 55) + (60 \times 60) + (58 \times 52)}{50 + 55 + 60 + 52} = \frac{12,501}{217} \approx 57.6\%
 $$
 
 ### 3. **Compute Overall Weighted Score**

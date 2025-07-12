@@ -9,9 +9,9 @@ For $n$ subjects over $k$ years:
 
 1. **Compute Weighted Mediana for Each Subject:**
 
-$$
+```math
 \text{Med}_i = \frac{\sum_{j=1}^{k} (\text{mediana}_{i,j} \times n_{i,j})}{\sum_{j=1}^{k} n_{i,j}}
-$$
+```
 
 Where:
 

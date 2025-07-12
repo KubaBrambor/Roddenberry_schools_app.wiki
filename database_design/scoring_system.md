@@ -10,7 +10,7 @@ For $n$ subjects over $k$ years:
 1. **Compute Weighted Mediana for Each Subject:**
 
 $$
-\mathrm{Med}_i = \frac{\sum_{j=1}^{k} (\text{mediana}_{i,j} \times n_{i,j})}{\sum_{j=1}^{k} n_{i,j}}
+\mathrm{Med}_i = \frac{\sum_{j=1}^{k} \bigl(\text{mediana}_{i,j} \times n_{i,j}\bigr)}{\sum_{j=1}^{k} n_{i,j}}
 $$
 
 Where:
@@ -47,36 +47,36 @@ For each subject over the past years, collect:
 
 For example:
 
-| Year | Matematyka: Mediana (%) / n | Polski: Mediana (%) / n | Angielski: Mediana (%) / n |
-| ---- | --------------------------- | ----------------------- | -------------------------- |
-| 2021 | 60 / 50                     | 58 / 50                 | 55 / 50                    |
-| 2022 | 62 / 55                     | 61 / 55                 | 57 / 55                    |
-| 2023 | 65 / 60                     | 63 / 60                 | 60 / 60                    |
-| 2024 | 63 / 52                     | 59 / 52                 | 58 / 52                    |
+| Year | Maths: median (%) / n | Polish: median (%) / n | English: median (%) / n |
+| ---- | --------------------- | ---------------------- | ----------------------- |
+| 2021 | 60 / 50               | 58 / 50                | 55 / 50                 |
+| 2022 | 62 / 55               | 61 / 55                | 57 / 55                 |
+| 2023 | 65 / 60               | 63 / 60                | 60 / 60                 |
+| 2024 | 63 / 52               | 59 / 52                | 58 / 52                 |
 
 Subject weights:
 
-- Matematyka: 0.4
-- Polski: 0.3
-- Angielski: 0.3
+- Maths: 0.4
+- Polish: 0.3
+- English: 0.3
 
 ### 2. **Calculate Weighted Mediana for Each Subject**
 
 For each subject, compute the weighted average of the mediana over the four years, using the number of examinees as weights.
 
-**Matematyka:**
+**Maths:**
 
 $$
 \mathrm{Med}_m = \frac{(60 \times 50) + (62 \times 55) + (65 \times 60) + (63 \times 52)}{50 + 55 + 60 + 52} = \frac{13,586}{217} \approx 62.6\%
 $$
 
-**Polski:**
+**Polish:**
 
 $$
 \mathrm{Med}_p = \frac{(58 \times 50) + (61 \times 55) + (63 \times 60) + (59 \times 52)}{50 + 55 + 60 + 52} = \frac{13,103}{217} \approx 60.4\%
 $$
 
-**Angielski:**
+**English:**
 
 $$
 \mathrm{Med}_a = \frac{(55 \times 50) + (57 \times 55) + (60 \times 60) + (58 \times 52)}{50 + 55 + 60 + 52} = \frac{12,501}{217} \approx 57.6\%

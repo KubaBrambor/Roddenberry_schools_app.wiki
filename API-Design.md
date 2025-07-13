@@ -20,6 +20,8 @@ GET /api/schools
 | `etap_ids`                  | string  | comma‑separated list of education‑stage IDs            |
 | `ksztalcenie_ids`           | string  | comma‑separated list of vocational‑training‑IDs        |
 | `score_min`, `score_max`    | number  | score range filters (e.g. `score_min=50&score_max=80`) |
+| `page`                      | integer | page number (default: `1`)                             |
+| `size`                      | integer | items per page (default: `50`, max: `500`)             |
 
 > **Why query parameters?**
 >
